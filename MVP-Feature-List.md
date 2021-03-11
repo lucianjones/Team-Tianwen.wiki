@@ -4,7 +4,6 @@ QueueFlood, a Stack Overflow clone, is a website where programmers can come toge
 # 1.New account creation, login, and guest/demo login
 
 * Users can login, logout, and signup
-* Ability to try the site via demo login
 * Users can't ask, answer, or vote questions without logging in
 * When logged in the user is directed to the user's profile page
 * When logged out, the user is directed to the sign in page
