@@ -1,3 +1,5 @@
+![My Database Schema](https://dbdiagram.io/d/605e3705ecb54e10c33d79a3)
+
 # Users
 
 | __Column Name__ | __Data type__ | __Details__ |
@@ -41,3 +43,4 @@
 | userId | integer | not null, foreign Key |
 | created_at | datetime | not null|
 | updated_at | datetime | not null|
+
