@@ -1,4 +1,4 @@
-![My Database Schema](https://dbdiagram.io/d/605e3705ecb54e10c33d79a3)
+[My Database Schema](https://dbdiagram.io/d/605e3705ecb54e10c33d79a3)
 
 # Users
 
